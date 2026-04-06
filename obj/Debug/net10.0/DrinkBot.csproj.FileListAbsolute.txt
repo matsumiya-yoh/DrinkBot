@@ -1,0 +1,14 @@
+C:\Users\matsumiya\TestFolder\DrinkBot\bin\Debug\net10.0\DrinkBot.exe
+C:\Users\matsumiya\TestFolder\DrinkBot\bin\Debug\net10.0\DrinkBot.deps.json
+C:\Users\matsumiya\TestFolder\DrinkBot\bin\Debug\net10.0\DrinkBot.runtimeconfig.json
+C:\Users\matsumiya\TestFolder\DrinkBot\bin\Debug\net10.0\DrinkBot.dll
+C:\Users\matsumiya\TestFolder\DrinkBot\bin\Debug\net10.0\DrinkBot.pdb
+C:\Users\matsumiya\TestFolder\DrinkBot\obj\Debug\net10.0\DrinkBot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matsumiya\TestFolder\DrinkBot\obj\Debug\net10.0\DrinkBot.AssemblyInfoInputs.cache
+C:\Users\matsumiya\TestFolder\DrinkBot\obj\Debug\net10.0\DrinkBot.AssemblyInfo.cs
+C:\Users\matsumiya\TestFolder\DrinkBot\obj\Debug\net10.0\DrinkBot.csproj.CoreCompileInputs.cache
+C:\Users\matsumiya\TestFolder\DrinkBot\obj\Debug\net10.0\DrinkBot.dll
+C:\Users\matsumiya\TestFolder\DrinkBot\obj\Debug\net10.0\refint\DrinkBot.dll
+C:\Users\matsumiya\TestFolder\DrinkBot\obj\Debug\net10.0\DrinkBot.pdb
+C:\Users\matsumiya\TestFolder\DrinkBot\obj\Debug\net10.0\DrinkBot.genruntimeconfig.cache
+C:\Users\matsumiya\TestFolder\DrinkBot\obj\Debug\net10.0\ref\DrinkBot.dll
